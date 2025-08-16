@@ -1,0 +1,238 @@
+category_code,category
+CAT1,Agriculture
+CAT2,Aviation & Transport
+CAT3,Banking & Finance
+CAT4,"Cafés, Restaurants & Bars"
+CAT5,Conglomerate
+CAT6,Construction
+CAT7,Consumer Goods
+CAT8,Defense
+CAT9,"Distillers, Vintners, & Breweries"
+CAT10,Energy
+CAT11,Food & Beverages
+CAT12,Manufacturing & Production
+CAT13,Media
+CAT14,Medical
+CAT15,Mining
+CAT16,Postal Service
+CAT17,Retail
+CAT18,Telecommunications
+CAT19,Tourism & Hotels
+CAT20,Hotel
+CAT21,Ceremonial Paper Goods
+CAT22,Restaurant
+CAT23,Wine
+CAT24,Mint
+CAT25,Religious Goods
+CAT26,Confectionery
+CAT27,Brewery
+CAT28,Watermill
+CAT29,Woodworking
+CAT30,Mill
+CAT31,Harbour
+CAT32,Sake
+CAT33,Tea
+CAT34,Herbs
+CAT35,Metalworking
+CAT36,Foundry
+CAT37,Sheep Farming
+CAT38,Pub
+CAT39,Salt
+CAT40,Cognac
+CAT41,"Originally Mining, Currently Paper"
+CAT42,Glass
+CAT43,Inn
+CAT44,Pharmacy
+CAT45,Paper
+CAT46,Bakery
+CAT47,Miso
+CAT48,Textile
+CAT49,Iron Processing
+CAT50,Blacksmith
+CAT51,Vineyard
+CAT52,Bell
+CAT53,Jewelry
+CAT54,Metalworking Factory
+CAT55,Church
+CAT56,Sea Weed
+CAT57,Chemicals
+CAT58,Baths
+CAT59,Clothing
+CAT60,Boat Building
+CAT61,Wine Bar
+CAT62,Cheese
+CAT63,Clock
+CAT64,Textiles
+CAT65,Jeweler
+CAT66,Bank
+CAT67,Transport
+CAT68,Industry
+CAT69,Candles
+CAT70,Publisher
+CAT71,Ceramics
+CAT72,Chandler
+CAT73,Pottery
+CAT74,Brushes
+CAT75,Ferry
+CAT76,Lighthouse
+CAT77,Butcher
+CAT78,Metalwork
+CAT79,Holding
+CAT80,National Postal Service
+CAT81,Distillery
+CAT82,Firearms
+CAT83,Pickle
+CAT84,Publishing
+CAT85,Sauce
+CAT86,Real Estate
+CAT87,Rope
+CAT88,Gunpowder
+CAT89,Food
+CAT90,Aluminium
+CAT91,Soap
+CAT92,Lacquerware
+CAT93,Knives
+CAT94,Iron
+CAT95,Pottery Retail
+CAT96,Perfume
+CAT97,Beds
+CAT98,Oil
+CAT99,Stamps
+CAT100,Fish
+CAT101,Retailing
+CAT102,Building Material
+CAT103,Stone
+CAT104,Fishing Flies
+CAT105,Incense
+CAT106,Ink
+CAT107,Printing
+CAT108,Herbal Medicine
+CAT109,Paint
+CAT110,Leather
+CAT111,Vinegar
+CAT112,Cloth
+CAT113,Udon Noodles
+CAT114,Turkish Bath
+CAT115,Champagne
+CAT116,Supermarket
+CAT117,Retailer
+CAT118,Tiles
+CAT119,Furnaces
+CAT120,Fans
+CAT121,Utensil
+CAT122,Seed
+CAT123,Fertilizer
+CAT124,Restaurant/Hotel
+CAT125,Shoes
+CAT126,Bookstore
+CAT127,Metal
+CAT128,Bells
+CAT129,Hospital
+CAT130,Pharmaceutical
+CAT131,Soy Sauce
+CAT132,Property
+CAT133,"Pharmaceutical, Sake"
+CAT134,Slate
+CAT135,Agricultural
+CAT136,Stonemasonry
+CAT137,Stationery
+CAT138,Woodwork
+CAT139,Brass And Silver Accessories
+CAT140,Fuel
+CAT141,Cosmetics
+CAT142,Drums
+CAT143,Paper Lantern
+CAT144,Farm
+CAT145,Shipping
+CAT146,Papermaking
+CAT147,Iron Works
+CAT148,Eyeglasses
+CAT149,Fuel Storage
+CAT150,Wholesale
+CAT151,Cymbals
+CAT152,Castella
+CAT153,Soba Noodles
+CAT154,Uchiwa
+CAT155,Stone Mill
+CAT156,Funerary Items
+CAT157,Seafood
+CAT158,Stonework
+CAT159,Shichimi
+CAT160,Ironware
+CAT161,Foods
+CAT162,Kitchen Knife
+CAT163,Pillow
+CAT164,Tatami
+CAT165,Bag
+CAT166,Sōmen Noodles
+CAT167,Nickel
+CAT168,Nursery
+CAT169,Jewellery
+CAT170,Fishing Tackle
+CAT171,Linen
+CAT172,Office Supplies
+CAT173,Health Care Products
+CAT174,Medical Supplies
+CAT175,Insurance
+CAT176,Machinery
+CAT177,Seal
+CAT178,"Wax, Candles"
+CAT179,Newspaper
+CAT180,Farming Material
+CAT181,Wedding Hall
+CAT182,Blades
+CAT183,Safe
+CAT184,Dolls
+CAT185,Scissors
+CAT186,Porcelain
+CAT187,Beltmaker
+CAT188,Strings
+CAT189,Wrought Iron
+CAT190,Spice
+CAT191,Kiln
+CAT192,Scales
+CAT193,Fireworks
+CAT194,Paper Lanterns
+CAT195,Tissues & Wallpapers
+CAT196,Tools
+CAT197,Chinese Medicine
+CAT198,"Pharmacy, Paper Goods, Incense"
+CAT199,Wool Fabrics
+CAT200,Post
+CAT201,Oil Paints
+CAT202,Currency
+CAT203,Trade
+CAT204,Metalware
+CAT205,Sealing Wax And Ink
+CAT206,Antique
+CAT207,Auctions
+CAT208,Karasumi
+CAT209,Hats
+CAT210,Mouth Harps
+CAT211,Theatre
+CAT212,Watches
+CAT213,Appliances
+CAT214,Prayer Beads
+CAT215,Catering Equipment
+CAT216,Confectionary
+CAT217,Toyshop
+CAT218,Trading
+CAT219,Housewares
+CAT220,Hanpen
+CAT221,Chocolate
+CAT222,Architecture
+CAT223,Pawnbroker
+CAT224,Dried Goods
+CAT225,Taiko Drum
+CAT226,Optics
+CAT227,Clocks
+CAT228,Fashion
+CAT229,Silversmith
+CAT230,Umbrellas
+CAT231,Inkstone
+CAT232,Tofu
+CAT233,Noodles
+CAT234,Yōkan
+CAT235,Almanac
+CAT236,Fabric
+CAT237,Pickles
